@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LibreriaMath")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3df084de8b6f71cc60c959ca7b27d212dbb13b16")]
 [assembly: System.Reflection.AssemblyProductAttribute("LibreriaMath")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LibreriaMath")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
